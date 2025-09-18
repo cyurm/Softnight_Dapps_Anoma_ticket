@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>README - ANOMA Concert Ticket DApp (Demo)</title>
+  <style>
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;line-height:1.5;margin:24px;color:#0b1220}
+    code,pre{background:#f4f6f8;padding:2px 4px;border-radius:6px}
+    a{color:#0b7285}
+  </style>
+</head>
+<body>
+  <h1>ANOMA Concert Ticket — DApp Demo (Tanpa Instalasi)</h1>
+  <p>Buka <code>index.html</code> langsung di browser. Tidak perlu server atau instalasi tambahan.</p>
+
+  <h2>Fitur</h2>
+  <ul>
+    <li>Mock Wallet: generate alamat pseudo (prefiks <code>anoma_</code>)</li>
+    <li>Buat Event: nama, tanggal, lokasi, total supply</li>
+    <li>Mint Tiket: tier, jumlah, update supply</li>
+    <li>Daftar Tiket: milik wallet aktif, QR code berisi payload tiket</li>
+    <li>Transfer Tiket: ganti pemilik dengan alamat tujuan</li>
+    <li>Penyimpanan: <code>localStorage</code> untuk event, tiket, dan wallet</li>
+  </ul>
+
+  <h2>Cara Pakai</h2>
+  <ol>
+    <li>Click <strong>Connect Wallet</strong>.</li>
+    <li>Buat event pada bagian <strong>Buat Event</strong>.</li>
+    <li>Pilih event, tentukan tier dan jumlah, lalu click <strong>Mint</strong>.</li>
+    <li>Lihat tiket pada <strong>Tiket Saya</strong>. QR bisa discan untuk payload JSON.</li>
+    <li>Untuk transfer, masukkan alamat tujuan lalu click <strong>Transfer</strong>.</li>
+  </ol>
+
+  <h2>Catatan Integrasi Anoma (On-chain)</h2>
+  <p>Demo ini belum terhubung ke jaringan Anoma. Untuk produksi:</p>
+  <ul>
+    <li>Gunakan wallet Anoma / SDK untuk <em>signing</em> dan <em>account abstraction</em>.</li>
+    <li>Definisikan tipe aset tiket sebagai <em>intents</em> atau <em>tokens</em> sesuai model Anoma.</li>
+    <li>Ganti operasi <code>mint</code> dan <code>transfer</code> menjadi transaksi on-chain.</li>
+    <li>Verifikasi QR di sisi petugas dengan validasi on-chain (status, pemilik).</li>
+  </ul>
+
+  <h2>Data Lokal</h2>
+  <ul>
+    <li><code>anoma_ticket_wallet</code>: info wallet</li>
+    <li><code>anoma_ticket_events</code>: daftar event</li>
+    <li><code>anoma_ticket_tickets</code>: daftar tiket</li>
+  </ul>
+
+  <p>Hapus data demo dengan <code>localStorage.clear()</code> di konsol browser.</p>
+</body>
+</html>
+
+
